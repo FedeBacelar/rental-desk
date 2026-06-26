@@ -1,0 +1,7 @@
+.git
+.angular
+node_modules
+dist
+.env
+web-runtime*.log
+*.log

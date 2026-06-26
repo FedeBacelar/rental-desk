@@ -1,0 +1,10 @@
+@if (authStore.isBootstrapping()) {
+  <div class="session-splash" role="status" aria-live="polite">
+    <div class="session-splash-panel">
+      <span class="spinner"></span>
+      <strong>Verificando sesión</strong>
+    </div>
+  </div>
+}
+
+<router-outlet />
